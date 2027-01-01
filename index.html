@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly - English Vocabulary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Wordly</h1>
+        <p>Your personal English notebook</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Hello, Learner!</h2>
+            <p>Let's learn something new today.</p>
+        </section>
+
+        <section class="word-card">
+            <span>WORD OF THE DAY</span>
+            <h2>Serendipity</h2>
+            <p class="pronunciation">/ˌser.ənˈdɪp.ə.ti/</p>
+            <p>The chance of finding something beautiful unexpectedly.</p>
+            <p class="persian">یافتن اتفاقی چیزهای خوب</p>
+        </section>
+
+       <section class="search">
+    <h2>My Vocabulary</h2>
+
+    <input id="wordInput" type="text"
+        placeholder="Enter an English word">
+
+    <input id="meaningInput" type="text"
+        placeholder="Enter Persian meaning">
+
+    <button onclick="addWord()">Add Word</button>
+
+    <div id="wordList"></div>
+</section> 
+
+    </main>
+
+    <footer>
+        <p>Made with Wordly ♡</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

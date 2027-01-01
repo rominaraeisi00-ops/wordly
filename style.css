@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f4fb;
+    font-family: Arial, sans-serif;
+    color: #40374b;
+}
+
+header {
+    text-align: center;
+    padding: 35px;
+    background: #e9dff3;
+}
+
+header h1 {
+    color: #795b96;
+    font-size: 36px;
+    margin: 0;
+}
+
+header p {
+    color: #796d83;
+}
+
+main {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.word-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #ddd3e8;
+}
+
+.word-card span {
+    color: #9a7bb5;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.word-card h2 {
+    font-size: 35px;
+    color: #795b96;
+}
+
+.pronunciation {
+    color: #999;
+}
+
+.persian {
+    color: #a27bb9;
+    font-weight: bold;
+}
+
+.search {
+    margin-top: 35px;
+    text-align: center;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #ddd0e8;
+    border-radius: 10px;
+    width: 65%;
+}
+
+button {
+    padding: 13px 22px;
+    background: #9473ad;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #95889f;
+}
+.word-item {
+    background: white;
+    margin-top: 15px;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 3px 12px #ddd3e8;
+}
+
+.word-item strong {
+    color: #795b96;
+    font-size: 20px;
+}
+
+.word-item p {
+    color: #777;
+}
